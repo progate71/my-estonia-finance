@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Transol OÜ — Logistika & Veoteenused Euroopas</title>
+<title>Kaubavedu Maardu | Transol OÜ — Logistika & Veoteenused Euroopas</title>
 
 <!-- SEO: Canonical & hreflang -->
 <link rel="canonical" href="https://www.transol.ee/">
@@ -18,7 +18,7 @@
 <!-- SEO: Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.transol.ee/">
-<meta property="og:title" content="Transol OÜ — Logistika & Veoteenused Euroopas">
+<meta property="og:title" content="Kaubavedu Maardu | Transol OÜ — Logistika & Veoteenused">
 <meta property="og:description" content="Professionaalne kaubavedu üle Euroopa. FTL/LTL veod, ladustamine, temperatuurirežiim. Maardu, Eesti. +372 5822 7405">
 <meta property="og:locale" content="et_EE">
 <meta property="og:locale:alternate" content="ru_RU">
@@ -33,15 +33,16 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "FreightForwarder",
+  "@type": "MovingCompany",
+  "@id": "https://www.transol.ee/#business",
   "name": "Transol OÜ",
   "url": "https://www.transol.ee",
   "logo": "https://www.transol.ee/assets/logo.png",
-  "telephone": "+37258227405",
+  "telephone": "+372 5822 7405",
   "email": "eduard@transol.ee",
   "contactPoint": {
     "@type": "ContactPoint",
-    "telephone": "+37258227405",
+    "telephone": "+372 5822 7405",
     "contactType": "customer service",
     "availableLanguage": ["Estonian","Russian","English"]
   },
@@ -49,21 +50,36 @@
     "@type": "PostalAddress",
     "streetAddress": "Vana-Narva mnt 26",
     "addressLocality": "Maardu",
+    "addressRegion": "Harju maakond",
     "postalCode": "74114",
     "addressCountry": "EE"
   },
-  "areaServed": "Europe",
-  "description": "Estonian freight transport and logistics company providing FTL/LTL road transport, warehousing, temperature-controlled transport, and international logistics across Europe.",
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 59.47234,
+    "longitude": 25.01823
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "08:00",
+    "closes": "18:00"
+  }],
+  "areaServed": {
+    "@type": "Place",
+    "name": "Europe"
+  },
+  "description": "Eesti rahvusvaheline kaubaveo ja logistikaettevõte. FTL/LTL maanteeveod, ladustamine, temperatuurirežiimiga transport, rahvusvaheline logistika üle Euroopa. Maardu, Harju maakond.",
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
-    "name": "Logistics Services",
+    "name": "Logistikateenused",
     "itemListElement": [
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Road Transport FTL/LTL"}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Warehousing"}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "International Logistics"}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Temperature Controlled Transport"}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Project Logistics"}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Real-Time GPS Tracking"}}
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Maanteeveod FTL/LTL"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Ladustamine"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Rahvusvaheline logistika"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Temperatuurirežiimiga transport"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Projektilogistika"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "GPS-jälgimine reaalajas"}}
     ]
   }
 }
