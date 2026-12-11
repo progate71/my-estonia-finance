@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transol OÜ — Logistika & Veoteenused Euroopas</title>
+
+<!-- SEO: Canonical & hreflang -->
+<link rel="canonical" href="https://www.transol.ee/">
+<link rel="alternate" hreflang="et" href="https://www.transol.ee/">
+<link rel="alternate" hreflang="ru" href="https://www.transol.ee/?lang=ru">
+<link rel="alternate" hreflang="en" href="https://www.transol.ee/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://www.transol.ee/">
+
+<!-- SEO: Meta description (ET default; JS overwrites for RU/EN) -->
+<meta name="description" content="Transol OÜ — usaldusväärne kaubavedu ja logistika üle Euroopa. FTL/LTL maanteeveod, ladustamine, temperatuurirežiim, rahvusvaheline logistika. Küsige pakkumist: +372 5822 7405.">
+
+<!-- SEO: Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.transol.ee/">
+<meta property="og:title" content="Transol OÜ — Logistika & Veoteenused Euroopas">
+<meta property="og:description" content="Professionaalne kaubavedu üle Euroopa. FTL/LTL veod, ladustamine, temperatuurirežiim. Maardu, Eesti. +372 5822 7405">
+<meta property="og:locale" content="et_EE">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+
+<!-- SEO: Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Transol OÜ — Logistika & Veoteenused">
+<meta name="twitter:description" content="Professionaalne kaubavedu üle Euroopa. FTL/LTL, ladustamine, temperatuurirežiim.">
+
+<!-- SEO: Schema.org JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FreightForwarder",
+  "name": "Transol OÜ",
+  "url": "https://www.transol.ee",
+  "logo": "https://www.transol.ee/assets/logo.png",
+  "telephone": "+37258227405",
+  "email": "eduard@transol.ee",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+37258227405",
+    "contactType": "customer service",
+    "availableLanguage": ["Estonian","Russian","English"]
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Vana-Narva mnt 26",
+    "addressLocality": "Maardu",
+    "postalCode": "74114",
+    "addressCountry": "EE"
+  },
+  "areaServed": "Europe",
+  "description": "Estonian freight transport and logistics company providing FTL/LTL road transport, warehousing, temperature-controlled transport, and international logistics across Europe.",
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Logistics Services",
+    "itemListElement": [
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Road Transport FTL/LTL"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Warehousing"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "International Logistics"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Temperature Controlled Transport"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Project Logistics"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Real-Time GPS Tracking"}}
+    ]
+  }
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --navy:#0a1628;--navy2:#0f2040;--blue:#1a4fa0;--accent:#f4a020;--accent2:#e8880a;--white:#ffffff;--gray:#8a9bb5;--text:#d0daea; }
+  *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+  body{font-family:'Barlow',sans-serif;background:var(--navy);color:var(--white);overflow-x:hidden}
+  body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");pointer-events:none;z-index:1000;opacity:.4}
+
+  nav{position:fixed;top:0;left:0;right:0;z-index:999;display:flex;align-items:center;justify-content:space-between;padding:0 60px;height:70px;background:rgba(10,22,40,.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(26,79,160,.3)}
+  .nav-logo{font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:26px;letter-spacing:2px;color:var(--white);text-decoration:none}
+  .nav-logo span{color:var(--accent)}
+  .nav-links{display:flex;gap:28px;list-style:none;align-items:center}
+  .nav-links a{color:var(--gray);text-decoration:none;font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;transition:color .2s}
+  .nav-links a:hover{color:var(--accent)}
+  .nav-cta{background:var(--accent)!important;color:var(--navy)!important;padding:10px 20px;border-radius:2px;font-weight:700!important}
+  .nav-cta:hover{background:var(--accent2)!important}
+  .nav-right{display:flex;align-items:center;gap:16px}
+  .lang-switcher{display:flex;gap:3px}
+  .lang-btn{background:transparent;border:1px solid rgba(26,79,160,.4);color:var(--gray);font-family:'Barlow Condensed',sans-serif;font-size:12px;font-weight:700;letter-spacing:1px;padding:5px 10px;cursor:pointer;transition:all .2s;text-transform:uppercase}
+  .lang-btn:hover{border-color:var(--accent);color:var(--accent)}
+  .lang-btn.active{background:var(--accent);border-color:var(--accent);color:var(--navy)}
+
+  .hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:120px 60px 100px}
+  .hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 70% 50%,rgba(26,79,160,.15) 0%,transparent 70%),radial-gradient(ellipse 40% 40% at 20% 80%,rgba(244,160,32,.08) 0%,transparent 60%),linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%)}
+  .hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(26,79,160,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(26,79,160,.08) 1px,transparent 1px);background-size:60px 60px;animation:gridMove 20s linear infinite}
+  @keyframes gridMove{0%{transform:translateY(0)}100%{transform:translateY(60px)}}
+  .hero-stripe{position:absolute;top:-100px;right:-100px;width:600px;height:800px;background:linear-gradient(135deg,rgba(26,79,160,.12),transparent);transform:rotate(-15deg);border-left:2px solid rgba(244,160,32,.2)}
+  .hero-content{position:relative;z-index:2;max-width:700px}
+  .hero-tag{display:inline-flex;align-items:center;gap:10px;background:rgba(244,160,32,.1);border:1px solid rgba(244,160,32,.3);color:var(--accent);font-size:11px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;padding:8px 16px;margin-bottom:32px;animation:fadeUp .8s ease both}
+  .hero-tag::before{content:'';width:6px;height:6px;background:var(--accent);border-radius:50%;animation:pulse 2s infinite}
+  @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.5)}}
+  .hero h1{font-family:'Barlow Condensed',sans-serif;font-size:clamp(56px,8vw,96px);font-weight:900;line-height:.9;letter-spacing:-1px;text-transform:uppercase;margin-bottom:28px;animation:fadeUp .8s .1s ease both}
+  .hero h1 em{font-style:normal;color:var(--accent);display:block}
+  .hero p{font-size:17px;font-weight:300;line-height:1.7;color:var(--text);max-width:520px;margin-bottom:48px;animation:fadeUp .8s .2s ease both}
+  .hero-btns{display:flex;gap:16px;flex-wrap:wrap;animation:fadeUp .8s .3s ease both}
+  .btn-primary{background:var(--accent);color:var(--navy);padding:16px 36px;font-family:'Barlow Condensed',sans-serif;font-size:15px;font-weight:800;letter-spacing:2px;text-transform:uppercase;text-decoration:none;border-radius:2px;transition:all .2s;border:none;cursor:pointer}
+  .btn-primary:hover{background:var(--accent2);transform:translateY(-2px);box-shadow:0 8px 24px rgba(244,160,32,.3)}
+  .btn-outline{background:transparent;color:var(--white);padding:16px 36px;font-family:'Barlow Condensed',sans-serif;font-size:15px;font-weight:800;letter-spacing:2px;text-transform:uppercase;text-decoration:none;border-radius:2px;border:1px solid rgba(255,255,255,.2);transition:all .2s}
+  .btn-outline:hover{border-color:var(--accent);color:var(--accent)}
+  .stats-bar{position:absolute;bottom:0;left:0;right:0;background:rgba(15,32,64,.9);border-top:1px solid rgba(26,79,160,.3);padding:28px 60px;display:flex;gap:60px;z-index:2;animation:fadeUp .8s .5s ease both}
+  .stat{text-align:center}
+  .stat-num{font-family:'Barlow Condensed',sans-serif;font-size:36px;font-weight:900;color:var(--accent);line-height:1}
+  .stat-label{font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--gray);margin-top:4px}
+
+  section{padding:100px 60px}
+  .section-tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--accent);margin-bottom:16px}
+  .section-title{font-family:'Barlow Condensed',sans-serif;font-size:clamp(36px,5vw,56px);font-weight:900;text-transform:uppercase;line-height:1;margin-bottom:20px}
+  .section-sub{font-size:16px;font-weight:300;color:var(--text);max-width:560px;line-height:1.7;margin-bottom:60px}
+
+  #services{background:var(--navy2);position:relative}
+  #services::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--blue),transparent)}
+  .services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2px}
+  .service-card{background:rgba(10,22,40,.8);padding:48px 40px;position:relative;overflow:hidden;transition:all .3s;border:1px solid rgba(26,79,160,.15)}
+  .service-card:hover{background:rgba(26,79,160,.12);border-color:rgba(244,160,32,.3);transform:translateY(-4px)}
+  .service-card::after{content:'';position:absolute;bottom:0;left:0;width:0;height:3px;background:var(--accent);transition:width .3s}
+  .service-card:hover::after{width:100%}
+  .service-icon{font-size:40px;margin-bottom:24px;display:block}
+  .service-card h3{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:800;letter-spacing:1px;text-transform:uppercase;margin-bottom:14px}
+  .service-card p{font-size:14px;font-weight:300;color:var(--text);line-height:1.7}
+
+  #about{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+  .about-box{background:var(--navy2);border:1px solid rgba(26,79,160,.3);padding:48px;position:relative}
+  .about-box::before{content:'';position:absolute;top:-2px;left:40px;width:80px;height:4px;background:var(--accent)}
+  .about-box p{font-size:15px;font-weight:300;line-height:1.8;color:var(--text);margin-bottom:20px}
+  .about-box p:last-child{margin-bottom:0}
+  .about-badge{position:absolute;bottom:-20px;right:-20px;background:var(--accent);color:var(--navy);padding:20px 28px;text-align:center}
+  .about-badge strong{font-family:'Barlow Condensed',sans-serif;font-size:42px;font-weight:900;display:block;line-height:1}
+  .about-badge span{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+  .contact-info-list{margin-top:40px;display:flex;flex-direction:column;gap:16px}
+  .contact-info-item{display:flex;align-items:center;gap:16px;padding:16px 20px;background:rgba(26,79,160,.08);border-left:3px solid var(--accent)}
+  .ci-icon{font-size:20px}
+  .ci-text{font-size:14px;color:var(--text)}
+  .ci-text strong{display:block;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--gray);margin-bottom:2px}
+  .ci-text a{color:var(--text);text-decoration:none;transition:color .2s}
+  .ci-text a:hover{color:var(--accent)}
+
+  #request{background:var(--navy2);position:relative}
+  #request::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent)}
+  .form-layout{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+  .form-info h3{font-family:'Barlow Condensed',sans-serif;font-size:28px;font-weight:800;text-transform:uppercase;margin-bottom:20px}
+  .form-info p{font-size:14px;font-weight:300;color:var(--text);line-height:1.7;margin-bottom:32px}
+  .notify-badges{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:32px}
+  .notify-badge{display:flex;align-items:center;gap:8px;background:rgba(26,79,160,.15);border:1px solid rgba(26,79,160,.3);padding:10px 16px;font-size:13px;font-weight:600;color:var(--text)}
+  .form-wrap{background:rgba(10,22,40,.8);border:1px solid rgba(26,79,160,.2);padding:48px}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .form-group{margin-bottom:20px}
+  .form-group label{display:block;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gray);margin-bottom:8px}
+  .form-group input,.form-group select,.form-group textarea{width:100%;background:rgba(26,79,160,.08);border:1px solid rgba(26,79,160,.25);color:var(--white);padding:14px 16px;font-family:'Barlow',sans-serif;font-size:14px;outline:none;transition:border-color .2s;border-radius:0;appearance:none}
+  .form-group input::placeholder,.form-group textarea::placeholder{color:rgba(138,155,181,.5)}
+  .form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--accent);background:rgba(244,160,32,.04)}
+  .form-group select option{background:var(--navy2)}
+  .form-group textarea{resize:vertical;min-height:100px}
+  .form-submit{width:100%;background:var(--accent);color:var(--navy);border:none;padding:18px;font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:800;letter-spacing:2px;text-transform:uppercase;cursor:pointer;transition:all .2s;margin-top:8px}
+  .form-submit:hover{background:var(--accent2);transform:translateY(-2px);box-shadow:0 8px 24px rgba(244,160,32,.25)}
+  .success-msg{display:none;background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.3);color:#86efac;padding:20px;text-align:center;font-size:15px;margin-top:16px}
+
+  footer{background:#060e1c;padding:48px 60px;border-top:1px solid rgba(26,79,160,.2);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:24px}
+  .footer-logo{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:900;letter-spacing:2px}
+  .footer-logo span{color:var(--accent)}
+  .footer-address{font-size:13px;color:var(--gray);line-height:1.6;text-align:center}
+  .footer-copy{font-size:12px;color:rgba(138,155,181,.5)}
+
+  @keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+  .fade-up{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
+  .fade-up.visible{opacity:1;transform:translateY(0)}
+
+  @media(max-width:900px){
+    nav{padding:0 20px}
+    .nav-links{display:none}
+    section,.hero{padding:80px 24px}
+    .stats-bar{padding:20px 24px;gap:20px;flex-wrap:wrap}
+    #about{grid-template-columns:1fr;gap:40px}
+    .form-layout{grid-template-columns:1fr;gap:40px}
+    .form-row{grid-template-columns:1fr}
+    .form-wrap{padding:24px}
+    footer{padding:32px 24px;flex-direction:column;text-align:center}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-logo">TRANS<span>OL</span></a>
+  <ul class="nav-links">
+    <li><a href="#services" data-i18n="nav_services"></a></li>
+    <li><a href="#about" data-i18n="nav_about"></a></li>
+    <li><a href="#request" data-i18n="nav_contact"></a></li>
+    <li><a href="#request" class="nav-cta" data-i18n="nav_cta"></a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang-switcher">
+      <button class="lang-btn active" onclick="setLang('et')">ET</button>
+      <button class="lang-btn" onclick="setLang('ru')">RU</button>
+      <button class="lang-btn" onclick="setLang('en')">EN</button>
+    </div>
+  </div>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-bg"></div><div class="hero-grid"></div><div class="hero-stripe"></div>
+  <div class="hero-content">
+    <div class="hero-tag" data-i18n="hero_tag"></div>
+    <h1 data-i18n-html="hero_h1"></h1>
+    <p data-i18n="hero_p"></p>
+    <div class="hero-btns">
+      <a href="#request" class="btn-primary" data-i18n="hero_btn1"></a>
+      <a href="#services" class="btn-outline" data-i18n="hero_btn2"></a>
+    </div>
+  </div>
+  <div class="stats-bar">
+    <div class="stat"><div class="stat-num">15+</div><div class="stat-label" data-i18n="stat1"></div></div>
+    <div class="stat"><div class="stat-num">500+</div><div class="stat-label" data-i18n="stat2"></div></div>
+    <div class="stat"><div class="stat-num">30+</div><div class="stat-label" data-i18n="stat3"></div></div>
+    <div class="stat"><div class="stat-num">99%</div><div class="stat-label" data-i18n="stat4"></div></div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="section-tag fade-up" data-i18n="svc_tag"></div>
+  <h2 class="section-title fade-up" data-i18n="svc_title"></h2>
+  <p class="section-sub fade-up" data-i18n="svc_sub"></p>
+  <div class="services-grid">
+    <div class="service-card fade-up"><span class="service-icon">🚛</span><h3 data-i18n="s1_title"></h3><p data-i18n="s1_text"></p></div>
+    <div class="service-card fade-up"><span class="service-icon">📦</span><h3 data-i18n="s2_title"></h3><p data-i18n="s2_text"></p></div>
+    <div class="service-card fade-up"><span class="service-icon">🌍</span><h3 data-i18n="s3_title"></h3><p data-i18n="s3_text"></p></div>
+    <div class="service-card fade-up"><span class="service-icon">❄️</span><h3 data-i18n="s4_title"></h3><p data-i18n="s4_text"></p></div>
+    <div class="service-card fade-up"><span class="service-icon">🔧</span><h3 data-i18n="s5_title"></h3><p data-i18n="s5_text"></p></div>
+    <div class="service-card fade-up"><span class="service-icon">📡</span><h3 data-i18n="s6_title"></h3><p data-i18n="s6_text"></p></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about-visual fade-up">
+    <div class="about-box">
+      <div class="section-tag" data-i18n="about_tag"></div>
+      <h2 class="section-title">Transol OÜ</h2>
+      <p data-i18n="about_p1"></p>
+      <p data-i18n="about_p2"></p>
+      <p data-i18n="about_p3"></p>
+      <div class="about-badge"><strong>OÜ</strong><span data-i18n="about_badge"></span></div>
+    </div>
+  </div>
+  <div class="fade-up">
+    <div class="section-tag" data-i18n="contact_tag"></div>
+    <h2 class="section-title" data-i18n="contact_title"></h2>
+    <p class="section-sub" data-i18n="contact_sub"></p>
+    <div class="contact-info-list">
+      <div class="contact-info-item"><span class="ci-icon">👤</span><div class="ci-text"><strong data-i18n="ci_contact"></strong>Eduard Ioda</div></div>
+      <div class="contact-info-item"><span class="ci-icon">📍</span><div class="ci-text"><strong data-i18n="ci_address"></strong>Vana-Narva mnt 26, Maardu 74114, Estonia</div></div>
+      <div class="contact-info-item"><span class="ci-icon">📞</span><div class="ci-text"><strong data-i18n="ci_phone"></strong><a href="tel:+37258227405">+372 5822 7405</a></div></div>
+      <div class="contact-info-item"><span class="ci-icon">✉️</span><div class="ci-text"><strong data-i18n="ci_email"></strong><a href="mailto:eduard@transol.ee">eduard@transol.ee</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="request">
+  <div class="form-layout">
+    <div class="form-info fade-up">
+      <div class="section-tag" data-i18n="form_tag"></div>
+      <h2 class="section-title" data-i18n="form_title"></h2>
+      <p data-i18n="form_desc"></p>
+      <div class="notify-badges">
+        <div class="notify-badge">💬 WhatsApp</div>
+        <div class="notify-badge">📱 Viber</div>
+      </div>
+      <p style="font-size:13px;color:var(--gray)" data-i18n="form_note"></p>
+    </div>
+    <div class="form-wrap fade-up">
+      <form id="requestForm">
+        <div class="form-row">
+          <div class="form-group"><label data-i18n="f_name"></label><input type="text" id="f_name" required data-i18n-placeholder="f_name_ph"></div>
+          <div class="form-group"><label data-i18n="f_phone"></label><input type="tel" id="f_phone" required placeholder="+372 5xxx xxxx"></div>
+        </div>
+        <div class="form-group"><label data-i18n="f_email"></label><input type="email" id="f_email" placeholder="email@example.com"></div>
+        <div class="form-row">
+          <div class="form-group"><label data-i18n="f_from"></label><input type="text" id="f_from" required data-i18n-placeholder="f_from_ph"></div>
+          <div class="form-group"><label data-i18n="f_to"></label><input type="text" id="f_to" required data-i18n-placeholder="f_to_ph"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label data-i18n="f_weight"></label><input type="text" id="f_weight" data-i18n-placeholder="f_weight_ph"></div>
+          <div class="form-group">
+            <label data-i18n="f_cargo"></label>
+            <select id="f_cargo">
+              <option value="" data-i18n="cargo_0"></option>
+              <option data-i18n="cargo_1"></option>
+              <option data-i18n="cargo_2"></option>
+              <option data-i18n="cargo_3"></option>
+              <option data-i18n="cargo_4"></option>
+              <option data-i18n="cargo_5"></option>
+              <option data-i18n="cargo_6"></option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group"><label data-i18n="f_date"></label><input type="date" id="f_date"></div>
+        <div class="form-group"><label data-i18n="f_notes"></label><textarea id="f_notes" data-i18n-placeholder="f_notes_ph"></textarea></div>
+        <button type="submit" class="form-submit" data-i18n="f_submit"></button>
+        <div class="success-msg" id="successMsg" data-i18n="f_success"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">TRANS<span>OL</span> <span style="font-size:14px;color:var(--gray);font-weight:400">OÜ</span></div>
+  <div class="footer-address">Vana-Narva mnt 26, Maardu 74114, Estonia<br>
+    <a href="tel:+37258227405" style="color:var(--accent);text-decoration:none">+372 5822 7405</a> &nbsp;|&nbsp;
+    <a href="mailto:eduard@transol.ee" style="color:var(--accent);text-decoration:none">eduard@transol.ee</a>
+  </div>
+  <div class="footer-copy" data-i18n="footer_copy"></div>
+</footer>
+
+<script>
+const T = {
+  et:{
+    nav_services:"Teenused",nav_about:"Meist",nav_contact:"Kontakt",nav_cta:"Päring",
+    hero_tag:"Transol OÜ — Eesti logistikaettevõte",
+    hero_h1:"Usaldusväärne<em>Logistika</em>",
+    hero_p:"Professionaalne kaubavedu üle Euroopa. Kiire, turvaline ja tõhus — teie lasti kohaletoimetamine on meie missioon.",
+    hero_btn1:"Esita päring",hero_btn2:"Meie teenused",
+    stat1:"Aastat kogemust",stat2:"Klienti",stat3:"Riiki",stat4:"Täpsus",
+    svc_tag:"— Meie teenused",svc_title:"Logistikalahendused",
+    svc_sub:"Pakume täielikku logistikateenust — alates kauba kogumisest kuni lõpliku kohaletoimetamiseni.",
+    s1_title:"Maanteeveod",s1_text:"FTL ja LTL veod üle Euroopa. Kaasaegne autopark tagab ohutu ja õigeaegse tarne igasse sihtkohta.",
+    s2_title:"Ladustamine",s2_text:"Turvalised laopinnad Eestis. Kaupade käitlus, ladustamine ja varude haldamine vastavalt teie vajadustele.",
+    s3_title:"Rahvusvaheline logistika",s3_text:"Eksport ja import Euroopa riikidesse. Tolliformaalsuste korraldamine ja dokumentatsioon.",
+    s4_title:"Temperatuurirežiim",s4_text:"Tundliku kauba transport temperatuurikontrolliga — toit, ravimid, kemikaalid.",
+    s5_title:"Projektilogistika",s5_text:"Suuremahuliste ja ülekaaluliste lastide transport. Individuaalsed lahendused keeruliste projektide jaoks.",
+    s6_title:"Jälgimine reaalajas",s6_text:"GPS-jälgimine ja reaalajas teavitused. Teate alati, kus teie last asub.",
+    about_tag:"— Meist",
+    about_p1:"Transol OÜ on Eestis registreeritud logistikaettevõte, mis pakub kaubaveo- ja logistikateenuseid nii kohalikul kui rahvusvahelisel tasandil. Meie peakontor asub Maardus, Harjumaal.",
+    about_p2:"Oleme spetsialiseerunud usaldusväärsetele ja tõhusatele transpordilahenduste pakkumisele ettevõtetele üle kogu Euroopa. Meie kogenud meeskond tagab, et teie kaup jõuab sihtkohta õigel ajal ja ohutult.",
+    about_p3:"Meie tugevus seisneb paindlikkuses, professionaalsuses ja kliendikeskses lähenemises. Iga veotellimus on meile oluline.",
+    about_badge:"Registreeritud Eestis",
+    contact_tag:"— Kontaktandmed",contact_title:"Võtke ühendust",
+    contact_sub:"Oleme valmis vastama teie küsimustele ja leidma parimad logistikalahendused.",
+    ci_contact:"Kontaktisik",ci_address:"Aadress",ci_phone:"Telefon / WhatsApp / Viber",ci_email:"E-mail",
+    form_tag:"— Päringu esitamine",form_title:"Kaubaveo päring",
+    form_desc:"Täitke alljärgnev vorm ja me võtame teiega ühendust esimesel võimalusel. Päring saadetakse koheselt WhatsAppi ja Viberi kaudu.",
+    form_note:"⚡ Vastame 1–2 tunni jooksul tööpäevadel.\n📞 Kiired päringud: +372 5822 7405",
+    f_name:"Teie nimi *",f_name_ph:"Peeter Tamm",f_phone:"Telefon *",f_email:"E-mail",
+    f_from:"Lähtepunkt *",f_from_ph:"Tallinn, Eesti",f_to:"Sihtkoht *",f_to_ph:"Riia, Läti",
+    f_weight:"Kaal",f_weight_ph:"nt 500 kg",f_cargo:"Kaubaliik",f_date:"Soovitav kuupäev",
+    f_notes:"Lisainfo",f_notes_ph:"Kirjeldage kaupa või lisage täiendav info...",
+    f_submit:"🚛 Saada päring",
+    f_success:"✅ Päring edukalt saadetud! Eduard võtab teiega ühendust esimesel võimalusel.",
+    cargo_0:"Valige...",cargo_1:"Üldkaup",cargo_2:"Temperatuuritundlik kaup",
+    cargo_3:"Ohtlik kaup",cargo_4:"Suurmõõtmeline kaup",cargo_5:"Konteiner",cargo_6:"Muu",
+    footer_copy:"© 2024 Transol OÜ. Kõik õigused kaitstud.",
+    wa_h:"UUS KAUBAVEOP ÄRING — TRANSOL.EE",wa_name:"Nimi",wa_phone:"Telefon",wa_email:"E-mail",
+    wa_from:"Lähtepunkt",wa_to:"Sihtkoht",wa_weight:"Kaal",wa_cargo:"Kaubaliik",wa_date:"Kuupäev",wa_notes:"Lisainfo"
+  },
+  ru:{
+    nav_services:"Услуги",nav_about:"О нас",nav_contact:"Контакты",nav_cta:"Заявка",
+    hero_tag:"Transol OÜ — Эстонская логистическая компания",
+    hero_h1:"Надёжная<em>Логистика</em>",
+    hero_p:"Профессиональные грузоперевозки по всей Европе. Быстро, безопасно и эффективно — доставка вашего груза это наша миссия.",
+    hero_btn1:"Оставить заявку",hero_btn2:"Наши услуги",
+    stat1:"Лет опыта",stat2:"Клиентов",stat3:"Стран",stat4:"Точность",
+    svc_tag:"— Наши услуги",svc_title:"Логистические решения",
+    svc_sub:"Предоставляем полный спектр логистических услуг — от сбора груза до финальной доставки.",
+    s1_title:"Автоперевозки",s1_text:"FTL и LTL перевозки по всей Европе. Современный автопарк гарантирует безопасную и своевременную доставку в любую точку.",
+    s2_title:"Складирование",s2_text:"Безопасные складские площади в Эстонии. Обработка, хранение и управление запасами в соответствии с вашими потребностями.",
+    s3_title:"Международная логистика",s3_text:"Экспорт и импорт в страны Европы. Оформление таможенных процедур и документации.",
+    s4_title:"Температурный режим",s4_text:"Перевозка чувствительных грузов с температурным контролем — продукты питания, лекарства, химикаты.",
+    s5_title:"Проектная логистика",s5_text:"Перевозка крупногабаритных и тяжёлых грузов. Индивидуальные решения для сложных проектов.",
+    s6_title:"Отслеживание в реальном времени",s6_text:"GPS-мониторинг и уведомления в реальном времени. Вы всегда знаете, где находится ваш груз.",
+    about_tag:"— О нас",
+    about_p1:"Transol OÜ — зарегистрированная в Эстонии логистическая компания, предоставляющая услуги грузоперевозок и логистики как на местном, так и на международном уровне. Наш главный офис находится в Маарду, Харьюмаа.",
+    about_p2:"Мы специализируемся на надёжных и эффективных транспортных решениях для предприятий по всей Европе. Наша опытная команда гарантирует, что ваш груз прибудет в пункт назначения вовремя и в целости.",
+    about_p3:"Наша сила заключается в гибкости, профессионализме и клиентоориентированном подходе. Каждый заказ важен для нас.",
+    about_badge:"Зарегистрировано в Эстонии",
+    contact_tag:"— Контактные данные",contact_title:"Свяжитесь с нами",
+    contact_sub:"Мы готовы ответить на ваши вопросы и найти лучшие логистические решения.",
+    ci_contact:"Контактное лицо",ci_address:"Адрес",ci_phone:"Телефон / WhatsApp / Viber",ci_email:"E-mail",
+    form_tag:"— Заявка на перевозку",form_title:"Запрос на перевозку груза",
+    form_desc:"Заполните форму ниже, и мы свяжемся с вами в ближайшее время. Заявка немедленно поступит через WhatsApp и Viber.",
+    form_note:"⚡ Отвечаем в течение 1–2 часов в рабочие дни.\n📞 Срочные заявки: +372 5822 7405",
+    f_name:"Ваше имя *",f_name_ph:"Иван Петров",f_phone:"Телефон *",f_email:"E-mail",
+    f_from:"Место загрузки *",f_from_ph:"Таллин, Эстония",f_to:"Место назначения *",f_to_ph:"Рига, Латвия",
+    f_weight:"Вес груза",f_weight_ph:"напр. 500 кг",f_cargo:"Тип груза",f_date:"Желаемая дата",
+    f_notes:"Дополнительно",f_notes_ph:"Опишите груз или добавьте дополнительную информацию...",
+    f_submit:"🚛 Отправить заявку",
+    f_success:"✅ Заявка успешно отправлена! Эдуард свяжется с вами в ближайшее время.",
+    cargo_0:"Выберите...",cargo_1:"Генеральный груз",cargo_2:"Температурочувствительный груз",
+    cargo_3:"Опасный груз",cargo_4:"Крупногабаритный груз",cargo_5:"Контейнер",cargo_6:"Другое",
+    footer_copy:"© 2024 Transol OÜ. Все права защищены.",
+    wa_h:"НОВАЯ ЗАЯВКА НА ПЕРЕВОЗКУ — TRANSOL.EE",wa_name:"Имя",wa_phone:"Телефон",wa_email:"E-mail",
+    wa_from:"Место загрузки",wa_to:"Место назначения",wa_weight:"Вес",wa_cargo:"Тип груза",wa_date:"Дата",wa_notes:"Доп. информация"
+  },
+  en:{
+    nav_services:"Services",nav_about:"About",nav_contact:"Contact",nav_cta:"Get a Quote",
+    hero_tag:"Transol OÜ — Estonian Logistics Company",
+    hero_h1:"Reliable<em>Logistics</em>",
+    hero_p:"Professional freight transport across Europe. Fast, safe and efficient — delivering your cargo is our mission.",
+    hero_btn1:"Request a Quote",hero_btn2:"Our Services",
+    stat1:"Years Experience",stat2:"Clients",stat3:"Countries",stat4:"Accuracy",
+    svc_tag:"— Our Services",svc_title:"Logistics Solutions",
+    svc_sub:"We provide a full range of logistics services — from cargo collection to final delivery.",
+    s1_title:"Road Transport",s1_text:"FTL and LTL shipments across Europe. Our modern fleet ensures safe and on-time delivery to any destination.",
+    s2_title:"Warehousing",s2_text:"Secure warehouse facilities in Estonia. Goods handling, storage and inventory management tailored to your needs.",
+    s3_title:"International Logistics",s3_text:"Export and import to European countries. Customs clearance and full documentation support.",
+    s4_title:"Temperature Control",s4_text:"Transport of sensitive goods with temperature regulation — food, pharmaceuticals, chemicals.",
+    s5_title:"Project Logistics",s5_text:"Transport of oversized and heavy cargo. Custom solutions for complex projects.",
+    s6_title:"Real-Time Tracking",s6_text:"GPS monitoring and real-time notifications. You always know where your cargo is.",
+    about_tag:"— About Us",
+    about_p1:"Transol OÜ is an Estonian-registered logistics company providing freight and logistics services both locally and internationally. Our headquarters is located in Maardu, Harju County.",
+    about_p2:"We specialise in reliable and efficient transport solutions for businesses across Europe. Our experienced team ensures your cargo arrives at its destination on time and safely.",
+    about_p3:"Our strength lies in flexibility, professionalism and a client-focused approach. Every order matters to us.",
+    about_badge:"Registered in Estonia",
+    contact_tag:"— Contact Details",contact_title:"Get In Touch",
+    contact_sub:"We are ready to answer your questions and find the best logistics solutions for you.",
+    ci_contact:"Contact Person",ci_address:"Address",ci_phone:"Phone / WhatsApp / Viber",ci_email:"E-mail",
+    form_tag:"— Transport Request",form_title:"Freight Transport Request",
+    form_desc:"Fill in the form below and we will get back to you as soon as possible. Your request will be sent instantly via WhatsApp and Viber.",
+    form_note:"⚡ We respond within 1–2 hours on working days.\n📞 Urgent requests: +372 5822 7405",
+    f_name:"Your Name *",f_name_ph:"John Smith",f_phone:"Phone *",f_email:"E-mail",
+    f_from:"Loading Point *",f_from_ph:"Tallinn, Estonia",f_to:"Destination *",f_to_ph:"Riga, Latvia",
+    f_weight:"Cargo Weight",f_weight_ph:"e.g. 500 kg",f_cargo:"Cargo Type",f_date:"Preferred Date",
+    f_notes:"Additional Info",f_notes_ph:"Describe the cargo or add any additional information...",
+    f_submit:"🚛 Send Request",
+    f_success:"✅ Request sent successfully! Eduard will contact you as soon as possible.",
+    cargo_0:"Select...",cargo_1:"General Cargo",cargo_2:"Temperature Sensitive",
+    cargo_3:"Hazardous Goods",cargo_4:"Oversized Cargo",cargo_5:"Container",cargo_6:"Other",
+    footer_copy:"© 2024 Transol OÜ. All rights reserved.",
+    wa_h:"NEW FREIGHT REQUEST — TRANSOL.EE",wa_name:"Name",wa_phone:"Phone",wa_email:"E-mail",
+    wa_from:"Loading point",wa_to:"Destination",wa_weight:"Weight",wa_cargo:"Cargo type",wa_date:"Date",wa_notes:"Additional info"
+  }
+};
+
+let lang='et';
+
+function setLang(l){
+  lang=l;
+  document.documentElement.lang=l;
+  const t=T[l];
+  document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.getAttribute('data-i18n');if(t[k]!==undefined)el.textContent=t[k];});
+  document.querySelectorAll('[data-i18n-html]').forEach(el=>{const k=el.getAttribute('data-i18n-html');if(t[k]!==undefined)el.innerHTML=t[k];});
+  document.querySelectorAll('[data-i18n-placeholder]').forEach(el=>{const k=el.getAttribute('data-i18n-placeholder');if(t[k]!==undefined)el.placeholder=t[k];});
+  document.querySelectorAll('.lang-btn').forEach(btn=>btn.classList.toggle('active',btn.textContent.toLowerCase()===l));
+  const titles={et:'Transol OÜ — Logistika & Veoteenused',ru:'Transol OÜ — Логистика и грузоперевозки',en:'Transol OÜ — Logistics & Freight Transport'};
+  document.title=titles[l];
+}
+
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target);}});},{threshold:0.1});
+document.querySelectorAll('.fade-up').forEach(el=>obs.observe(el));
+
+document.getElementById('requestForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const t=T[lang];
+  const name=document.getElementById('f_name').value;
+  const phone=document.getElementById('f_phone').value;
+  const email=document.getElementById('f_email').value;
+  const from=document.getElementById('f_from').value;
+  const to=document.getElementById('f_to').value;
+  const weight=document.getElementById('f_weight').value;
+  const cargo=document.getElementById('f_cargo').value;
+  const date=document.getElementById('f_date').value;
+  const notes=document.getElementById('f_notes').value;
+  const dash='вЂ”';
+  const plainMsg=
+    `${t.wa_h}\n\n`+
+    `${t.wa_name}: ${name}\n`+
+    `${t.wa_phone}: ${phone}\n`+
+    `${t.wa_email}: ${email||dash}\n\n`+
+    `${t.wa_from}: ${from}\n`+
+    `${t.wa_to}: ${to}\n`+
+    `${t.wa_weight}: ${weight||dash}\n`+
+    `${t.wa_cargo}: ${cargo||dash}\n`+
+    `${t.wa_date}: ${date||dash}\n\n`+
+    `${t.wa_notes}: ${notes||dash}`;
+  const msg=encodeURIComponent(
+    `🚛 *${t.wa_h}*\n\n`+
+    `👤 *${t.wa_name}:* ${name}\n`+
+    `📞 *${t.wa_phone}:* ${phone}\n`+
+    `✉️ *${t.wa_email}:* ${email||'—'}\n\n`+
+    `📍 *${t.wa_from}:* ${from}\n`+
+    `🏁 *${t.wa_to}:* ${to}\n`+
+    `⚖️ *${t.wa_weight}:* ${weight||'—'}\n`+
+    `📦 *${t.wa_cargo}:* ${cargo||'—'}\n`+
+    `📅 *${t.wa_date}:* ${date||'—'}\n\n`+
+    `📝 *${t.wa_notes}:* ${notes||'—'}`
+  );
+  window.open(`https://wa.me/37258227405?text=${msg}`,'_blank');
+  setTimeout(()=>window.open(`viber://chat?number=%2B37258227405&text=${msg}`,'_blank'),800);
+  const sm=document.getElementById('successMsg');
+  sm.style.display='block';
+  this.reset();
+  setTimeout(()=>sm.style.display='none',6000);
+});
+
+const requestForm=document.getElementById('requestForm');
+const requestFormClone=requestForm.cloneNode(true);
+requestForm.replaceWith(requestFormClone);
+
+requestFormClone.addEventListener('submit',function(e){
+  e.preventDefault();
+  const t=T[lang];
+  const name=document.getElementById('f_name').value;
+  const phone=document.getElementById('f_phone').value;
+  const email=document.getElementById('f_email').value;
+  const from=document.getElementById('f_from').value;
+  const to=document.getElementById('f_to').value;
+  const weight=document.getElementById('f_weight').value;
+  const cargo=document.getElementById('f_cargo').value;
+  const date=document.getElementById('f_date').value;
+  const notes=document.getElementById('f_notes').value;
+  const dash='—';
+  const plainMsg=
+    `${t.wa_h}\n\n`+
+    `${t.wa_name}: ${name}\n`+
+    `${t.wa_phone}: ${phone}\n`+
+    `${t.wa_email}: ${email||dash}\n\n`+
+    `${t.wa_from}: ${from}\n`+
+    `${t.wa_to}: ${to}\n`+
+    `${t.wa_weight}: ${weight||dash}\n`+
+    `${t.wa_cargo}: ${cargo||dash}\n`+
+    `${t.wa_date}: ${date||dash}\n\n`+
+    `${t.wa_notes}: ${notes||dash}`;
+  const waMsg=encodeURIComponent(
+    `🚛 *${t.wa_h}*\n\n`+
+    `👤 *${t.wa_name}:* ${name}\n`+
+    `📞 *${t.wa_phone}:* ${phone}\n`+
+    `✉️ *${t.wa_email}:* ${email||dash}\n\n`+
+    `📌 *${t.wa_from}:* ${from}\n`+
+    `🏁 *${t.wa_to}:* ${to}\n`+
+    `⚖️ *${t.wa_weight}:* ${weight||dash}\n`+
+    `📦 *${t.wa_cargo}:* ${cargo||dash}\n`+
+    `📅 *${t.wa_date}:* ${date||dash}\n\n`+
+    `📝 *${t.wa_notes}:* ${notes||dash}`
+  );
+  const mailSubject=encodeURIComponent(t.wa_h);
+  const mailBody=encodeURIComponent(plainMsg);
+  window.open(`https://wa.me/37258227405?text=${waMsg}`,'_blank');
+  setTimeout(()=>window.location.href=`mailto:eduard@transol.ee?subject=${mailSubject}&body=${mailBody}`,200);
+  setTimeout(()=>window.open(`viber://chat?number=%2B37258227405&text=${waMsg}`,'_blank'),800);
+  const sm=document.getElementById('successMsg');
+  sm.style.display='block';
+  requestFormClone.reset();
+  setTimeout(()=>sm.style.display='none',6000);
+});
+
+const analyticsEndpoint='/collect.php';
+const sessionId=`s-${Date.now().toString(36)}-${Math.random().toString(36).slice(2,10)}`;
+const pageStart=Date.now();
+
+function trackEvent(type, details={}){
+  const payload={
+    type,
+    details,
+    page:window.location.pathname,
+    url:window.location.href,
+    referrer:document.referrer || '',
+    lang,
+    title:document.title,
+    screen:`${window.screen.width}x${window.screen.height}`,
+    viewport:`${window.innerWidth}x${window.innerHeight}`,
+    timezone:Intl.DateTimeFormat().resolvedOptions().timeZone || '',
+    session_id:sessionId,
+    ts:new Date().toISOString()
+  };
+  const body=JSON.stringify(payload);
+  if(navigator.sendBeacon){
+    navigator.sendBeacon(analyticsEndpoint,new Blob([body],{type:'application/json'}));
+    return;
+  }
+  fetch(analyticsEndpoint,{
+    method:'POST',
+    headers:{'Content-Type':'application/json'},
+    body,
+    keepalive:true
+  }).catch(()=>{});
+}
+
+trackEvent('pageview',{
+  query:window.location.search,
+  utm_source:new URLSearchParams(window.location.search).get('utm_source') || '',
+  utm_medium:new URLSearchParams(window.location.search).get('utm_medium') || '',
+  utm_campaign:new URLSearchParams(window.location.search).get('utm_campaign') || ''
+});
+
+document.addEventListener('click',event=>{
+  const target=event.target.closest('a,button');
+  if(!target){ return; }
+  const text=(target.textContent || '').trim().replace(/\s+/g,' ').slice(0,120);
+  const href=target.getAttribute('href') || '';
+  trackEvent('click',{
+    text,
+    href,
+    id:target.id || '',
+    classes:target.className || '',
+    section:target.closest('section,nav,footer')?.id || target.closest('section,nav,footer')?.tagName?.toLowerCase() || ''
+  });
+});
+
+requestFormClone.addEventListener('submit',()=>{
+  trackEvent('form_submit',{
+    route_from:document.getElementById('f_from').value || '',
+    route_to:document.getElementById('f_to').value || '',
+    cargo_type:document.getElementById('f_cargo').value || '',
+    has_email:document.getElementById('f_email').value ? 'yes' : 'no'
+  });
+});
+
+window.addEventListener('beforeunload',()=>{
+  trackEvent('page_exit',{
+    duration_ms:Date.now()-pageStart
+  });
+});
+
+setLang('et');
+</script>
+</body>
+</html>
